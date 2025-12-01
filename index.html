@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Geolokace-VSE</title>
+</head>
+<body>
+    <h1>Geolokace</h1>
+    <h2>Vzdálenost od VSE JM</h2>
+    <form>
+        <label for="userLocation">Vzdušná vzdálenost:</label>
+        <input type="text" id="userLocationJM" name="userLocation" placeholder="Zadejte svou polohu" readonly value="??? km">
+        <button id="buttonJM">Změřit</button>
+    </form>
+    <h2>Vzdálenost od VSE Žižkov</h2>
+    <form>
+        <label for="userLocation">Vzdušná vzdálenost:</label>
+        <input type="text" id="userLocationZizkov" name="userLocation" placeholder="Zadejte svou polohu" readonly value="??? km">
+        <button id="buttonZizkov">Změřit</button>
+    </form>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6/turf.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
